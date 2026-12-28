@@ -9,7 +9,7 @@
 			"container": {
 				"type": "string"
 			},
-			"test": {
+			"folder": {
 				"type": "string"
 			}
 		},
@@ -18,8 +18,8 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": {
-					"value": "@dataset().test",
+				"folderPath": {
+					"value": "@dataset().folder",
 					"type": "Expression"
 				},
 				"fileSystem": {
