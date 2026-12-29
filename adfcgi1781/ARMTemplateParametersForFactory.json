@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfcgi1781"
+		},
+		"LS_PostgreSql_password": {
+			"value": ""
+		},
+		"LS_SQL_DB_password": {
+			"value": ""
+		},
+		"LS_ADLS2_properties_typeProperties_url": {
+			"value": "https://dscgi.dfs.core.windows.net/"
+		},
+		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://cgi-keyvault.vault.azure.net/"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"value": "ep-nameless-unit-bs8dcjrf-pooler.c-7.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LS_SQL_DB_properties_typeProperties_server": {
+			"value": "cgi-server.database.windows.net"
+		},
+		"LS_SQL_DB_properties_typeProperties_database": {
+			"value": "DB-CGI_SQL"
+		},
+		"LS_SQL_DB_properties_typeProperties_userName": {
+			"value": "abhi1781"
+		}
+	}
+}
